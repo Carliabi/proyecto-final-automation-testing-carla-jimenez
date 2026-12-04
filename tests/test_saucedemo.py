@@ -6,7 +6,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from utils.helpers import hacer_login
-
+from pages.login_page import LoginPage
 
 @pytest.fixture
 def driver():
@@ -26,10 +26,12 @@ def driver():
     yield driver
 
     driver.quit()
-
-
+   
 def test_01_login(driver):
-    hacer_login(driver)
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("standard_user", "secret_sauce")
+
     espera = WebDriverWait(driver, 10)
     espera.until(EC.url_contains("/inventory.html"))
 
