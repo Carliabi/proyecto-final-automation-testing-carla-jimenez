@@ -98,3 +98,14 @@ def test_08_comprobar_producto_en_el_carrito(driver_logueado):
     assert producto_nombre_en_carrito == nombre_producto, (
         f'ERROR: Producto esperado "{nombre_producto}", en el carrito: "{producto_nombre_en_carrito}"'
     )
+
+def test_09_login_con_credenciales_invalidas(driver):
+    # Escenario negativo: el login tiene que fallar con datos inventados
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("usuario_inventado", "clave_incorrecta")
+
+    mensaje = login_page.obtener_mensaje_error()   # espera explícita
+
+    assert "do not match" in mensaje, f'ERROR: Mensaje esperado con "do not match", obtenido: {mensaje}'
+    assert "/inventory.html" not in driver.current_url, "ERROR: Se accedió al inventario con credenciales inválidas"
