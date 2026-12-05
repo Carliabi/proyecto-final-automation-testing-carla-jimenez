@@ -6,7 +6,9 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from utils.helpers import hacer_login
-
+from pages.login_page import LoginPage
+from pages.inventory_page import InventoryPage
+from pages.cart_page import CartPage
 
 @pytest.fixture
 def driver():
@@ -26,10 +28,12 @@ def driver():
     yield driver
 
     driver.quit()
-
-
+   
 def test_01_login(driver):
-    hacer_login(driver)
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("standard_user", "secret_sauce")
+
     espera = WebDriverWait(driver, 10)
     espera.until(EC.url_contains("/inventory.html"))
 
@@ -41,13 +45,17 @@ def test_01_login(driver):
     assert titulo_pagina == "Swag Labs", f'ERROR: Título de ventana esperado "Swag Labs", obtenido: {titulo_pagina}'
     assert titulo_seccion == "Products", f'ERROR: Título de sección esperado "Products", obtenido: {titulo_seccion}'
 
+
 def test_02_verificar_catalogo(driver):
-    hacer_login(driver)
-    espera = WebDriverWait(driver, 10)
-    espera.until(EC.url_contains("/inventory.html"))
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("standard_user", "secret_sauce")
+
+    inventory_page = InventoryPage(driver)
+    inventory_page.esperar_carga()
 
     titulo_pagina = driver.title
-    titulo_seccion = driver.find_element(By.CLASS_NAME, "title").text
+    titulo_seccion = inventory_page.obtener_titulo()
 
     assert titulo_pagina == "Swag Labs", f'ERROR: Título de ventana esperado "Swag Labs", obtenido: {titulo_pagina}'
     assert titulo_seccion == "Products", f'ERROR: Título de sección esperado "Products", obtenido: {titulo_seccion}'
@@ -114,36 +122,39 @@ def test_06_verificar_contador_carrito(driver):
 
 
 def test_07_navegar_carrito(driver):
-    hacer_login(driver)
-    espera = WebDriverWait(driver, 10)
-    espera.until(EC.url_contains("/inventory.html"))
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("standard_user", "secret_sauce")
 
-    #  Agrego el primer producto
-    driver.find_elements(By.CLASS_NAME, "inventory_item")[0].find_element(By.TAG_NAME, "button").click()
+    inventory_page = InventoryPage(driver)
+    inventory_page.esperar_carga()
 
-    driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
+    inventory_page.agregar_primer_producto()
+    inventory_page.abrir_carrito()
 
-    # Espera explícita
-    espera.until(EC.url_contains("/cart.html"))
+    cart_page = CartPage(driver)
+    cart_page.esperar_carga()   # espera explícita
 
     assert "/cart.html" in driver.current_url, "ERROR: No se redirigió a /cart.html"
 
 
 def test_08_comprobar_producto_en_el_carrito(driver):
-    hacer_login(driver)
-    espera = WebDriverWait(driver, 10)
-    espera.until(EC.url_contains("/inventory.html"))
+    login_page = LoginPage(driver)
+    login_page.abrir()
+    login_page.hacer_login("standard_user", "secret_sauce")
+
+    inventory_page = InventoryPage(driver)
+    inventory_page.esperar_carga()
 
     # Guardo el nombre del primer producto y lo agrego
-    first_item = driver.find_elements(By.CLASS_NAME, "inventory_item")[0]
-    nombre_producto = first_item.find_element(By.CLASS_NAME, "inventory_item_name").text
-    first_item.find_element(By.TAG_NAME, "button").click()
+    nombre_producto = inventory_page.obtener_nombre_primer_producto()
+    inventory_page.agregar_primer_producto()
+    inventory_page.abrir_carrito()
 
-    # Voy al carrito
-    driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
-    espera.until(EC.url_contains("/cart.html"))
+    cart_page = CartPage(driver)
+    cart_page.esperar_carga()
+    producto_nombre_en_carrito = cart_page.obtener_nombre_producto()
 
-    producto_nombre_en_carrito = driver.find_element(By.CLASS_NAME, "inventory_item_name").text
-
-    assert producto_nombre_en_carrito == nombre_producto, f'ERROR: Producto esperado "{nombre_producto}", en el carrito: "{producto_nombre_en_carrito}"'
-    
+    assert producto_nombre_en_carrito == nombre_producto, (
+        f'ERROR: Producto esperado "{nombre_producto}", en el carrito: "{producto_nombre_en_carrito}"'
+    )
