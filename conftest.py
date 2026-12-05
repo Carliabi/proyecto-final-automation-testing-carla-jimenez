@@ -2,6 +2,8 @@ import re
 from datetime import datetime
 from pathlib import Path
 
+import logging
+
 import pytest
 import pytest_html
 from selenium import webdriver
@@ -10,6 +12,8 @@ from webdriver_manager.chrome import ChromeDriverManager
 
 from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
+
+logger = logging.getLogger(__name__)
 
 
 # @pytest.fixture define una función setup/teardown reutilizable para los tests
@@ -38,6 +42,7 @@ def driver():
     # Instanciamos Chrome pasando el servicio y las opciones.
     # No usamos implicitly_wait: la sincronización se maneja con esperas explícitas
     driver = webdriver.Chrome(service=service, options=opciones)
+    logger.info("Chrome iniciado")
 
     # 'yield' entrega el navegador al test que lo pidió; el test corre en este punto
     yield driver
@@ -45,7 +50,7 @@ def driver():
     # TEARDOWN: lo que va después del 'yield' se ejecuta al terminar el test.
     # .quit() cierra las ventanas del navegador y finaliza el proceso del driver
     driver.quit()
-
+    logger.info("Chrome cerrado")
 
 @pytest.fixture
 def driver_logueado(driver):

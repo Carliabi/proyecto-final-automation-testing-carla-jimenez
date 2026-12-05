@@ -1,7 +1,8 @@
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-
+import logging 
+logger = logging.getLogger(__name__)
 
 class InventoryPage:
     """
@@ -59,6 +60,7 @@ class InventoryPage:
 
         self.espera.until(EC.url_contains("/inventory.html"))
         self.espera.until(EC.visibility_of_element_located(self.productos))
+        logger.info("Página de inventario cargada con productos visibles")
         
     def obtener_logo(self):
         """
@@ -119,6 +121,8 @@ class InventoryPage:
         Agrega el primer producto al carrito.
         """
 
+        nombre = self.obtener_nombre_primer_producto()
+        logger.info("Agregando al carrito el primer producto: %s", nombre)
         boton = self.obtener_primer_producto().find_element(By.TAG_NAME, "button")
         boton.click()
 
@@ -174,4 +178,5 @@ class InventoryPage:
         Hace click en el carrito.
         """
 
+        logger.info("Abriendo el carrito")
         self.driver.find_element(*self.cart_link).click()
