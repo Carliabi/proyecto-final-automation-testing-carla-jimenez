@@ -16,6 +16,7 @@ class LoginPage:
         self.username = (By.ID, "user-name")
         self.password = (By.ID, "password")
         self.login_button = (By.ID, "login-button")
+        self.error_message = (By.CSS_SELECTOR, '[data-test="error"]')
 
     def abrir(self):
         """Abre la página de login."""
@@ -26,4 +27,7 @@ class LoginPage:
         self.espera.until(EC.visibility_of_element_located(self.username)).send_keys(usuario)
         self.driver.find_element(*self.password).send_keys(clave)
         self.driver.find_element(*self.login_button).click()
-        
+
+    def obtener_mensaje_error(self):
+        """Espera a que aparezca el cartel de error y devuelve su texto."""
+        return self.espera.until(EC.visibility_of_element_located(self.error_message)).text
