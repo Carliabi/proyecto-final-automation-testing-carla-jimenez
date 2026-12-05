@@ -37,7 +37,7 @@ class InventoryPage:
 
         # Botón del menú
         self.menu_button = (By.ID, "react-burger-menu-btn")
-
+        
         # Filtro de productos
         self.filter_dropdown = (By.CLASS_NAME, "product_sort_container")
 
@@ -53,11 +53,13 @@ class InventoryPage:
 
     def esperar_carga(self):
         """
-        Espera a que la URL contenga /inventory.html.
+        Espera a que la URL contenga /inventory.html
+        y a que haya al menos un producto visible.
         """
 
         self.espera.until(EC.url_contains("/inventory.html"))
-
+        self.espera.until(EC.visibility_of_element_located(self.productos))
+        
     def obtener_logo(self):
         """
         Devuelve el texto del logo.
