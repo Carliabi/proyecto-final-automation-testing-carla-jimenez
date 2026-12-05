@@ -1,16 +1,17 @@
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
+import csv
+from pathlib import Path
 
-URL = "https://www.saucedemo.com"
-USUARIO_VALIDO = "standard_user"
-CLAVE_VALIDA = "secret_sauce"
+# Carpeta principal del proyecto (la que contiene "datos/")
+RAIZ = Path(__file__).resolve().parent.parent
 
 
-def hacer_login(driver, usuario="standard_user", clave="secret_sauce"):
-    # Abre saucedemo e inicia sesión con las credenciales.
-    driver.get(URL)
-    espera = WebDriverWait(driver, 10)
-    espera.until(EC.visibility_of_element_located((By.ID, "user-name"))).send_keys(usuario)
-    driver.find_element(By.ID, "password").send_keys(clave)
-    driver.find_element(By.ID, "login-button").click()
+def leer_csv(nombre_archivo):
+    """
+    Lee un CSV de la carpeta datos/ y devuelve una lista de diccionarios,
+    uno por fila, con los nombres de columna como claves.
+    """
+
+    ruta = RAIZ / "datos" / nombre_archivo
+
+    with open(ruta, newline="", encoding="utf-8") as archivo:
+        return list(csv.DictReader(archivo))

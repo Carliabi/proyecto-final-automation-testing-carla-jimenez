@@ -1,6 +1,8 @@
 from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
 from pages.cart_page import CartPage
+import pytest
+from utils.helpers import leer_csv
 
 
 def test_01_login(driver):
@@ -99,13 +101,22 @@ def test_08_comprobar_producto_en_el_carrito(driver_logueado):
         f'ERROR: Producto esperado "{nombre_producto}", en el carrito: "{producto_nombre_en_carrito}"'
     )
 
-def test_09_login_con_credenciales_invalidas(driver):
-    # Escenario negativo: el login tiene que fallar con datos inventados
+# Datos de prueba: se leen del CSV, una fila por caso
+DATOS_LOGIN_INVALIDO = leer_csv("login_invalido.csv")
+
+
+@pytest.mark.parametrize(
+    "usuario, clave, mensaje_esperado",
+    [(fila["usuario"], fila["clave"], fila["mensaje_esperado"]) for fila in DATOS_LOGIN_INVALIDO],
+    ids=[fila["caso"] for fila in DATOS_LOGIN_INVALIDO],
+)
+def test_09_login_invalido(driver, usuario, clave, mensaje_esperado):
+    # Escenario negativo: el mismo test corre una vez por cada fila del CSV
     login_page = LoginPage(driver)
     login_page.abrir()
-    login_page.hacer_login("usuario_inventado", "clave_incorrecta")
+    login_page.hacer_login(usuario, clave)
 
     mensaje = login_page.obtener_mensaje_error()   # espera explícita
 
-    assert "do not match" in mensaje, f'ERROR: Mensaje esperado con "do not match", obtenido: {mensaje}'
+    assert mensaje_esperado in mensaje, f'ERROR: Mensaje esperado con "{mensaje_esperado}", obtenido: {mensaje}'
     assert "/inventory.html" not in driver.current_url, "ERROR: Se accedió al inventario con credenciales inválidas"
