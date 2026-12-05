@@ -1,4 +1,9 @@
+import re
+from datetime import datetime
+from pathlib import Path
+
 import pytest
+import pytest_html
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
@@ -55,3 +60,34 @@ def driver_logueado(driver):
     InventoryPage(driver).esperar_carga()
 
     return driver
+
+# Carpeta donde se guardan las capturas de los tests fallidos
+CARPETA_CAPTURAS = Path(__file__).resolve().parent / "reports" / "capturas"
+
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    """
+    Se ejecuta después de cada test. Si falló, saca una captura de pantalla,
+    la guarda con fecha/hora y nombre del test, y la incluye en el reporte HTML.
+    """
+    outcome = yield
+    reporte = outcome.get_result()
+
+    # "call" es la fase en la que corre el test en sí
+    if reporte.when == "call" and reporte.failed:
+        driver = item.funcargs.get("driver")
+
+        if driver is not None:
+            CARPETA_CAPTURAS.mkdir(parents=True, exist_ok=True)
+
+            # Nombre: fecha_hora_nombre-del-test.png (sin caracteres raros)
+            fecha_hora = datetime.now().strftime("%Y%m%d_%H%M%S")
+            nombre_test = re.sub(r"[^\w\-]", "_", item.name)
+            ruta = CARPETA_CAPTURAS / f"{fecha_hora}_{nombre_test}.png"
+
+            # Guarda el archivo y también lo incrusta en el reporte
+            driver.save_screenshot(str(ruta))
+            extras = getattr(reporte, "extras", [])
+            extras.append(pytest_html.extras.png(driver.get_screenshot_as_base64()))
+            reporte.extras = extras
