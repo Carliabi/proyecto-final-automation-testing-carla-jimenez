@@ -5,7 +5,7 @@
 Framework de automatización de pruebas desarrollado como entrega final del curso de QA Automation (Talento Tech). Combina:
 
 - **Pruebas de UI** con Selenium WebDriver sobre [saucedemo.com](https://www.saucedemo.com), usando el patrón **Page Object Model**.
-- **Pruebas de API** con la biblioteca Requests sobre [JSONPlaceholder](https://jsonplaceholder.typicode.com).
+- **Pruebas de API** con la biblioteca Requests sobre [JSONPlaceholder](https://jsonplaceholder.typicode.com), incluyendo **encadenamiento de peticiones**.
 - **Pruebas parametrizadas** con datos externos en un archivo CSV.
 - **Reportes HTML**, capturas de pantalla automáticas en los fallos y **logging** de la ejecución.
 
@@ -104,6 +104,7 @@ El reporte HTML y el log se generan automáticamente gracias a la configuración
 | `test_api_02_post_crear_recurso` | POST: código 201 y datos devueltos |
 | `test_api_03_delete_recurso` | DELETE: código 200 |
 | `test_api_04_get_recurso_inexistente` | GET de un recurso inexistente: código 404 |
+| `test_api_05_encadenar_peticiones` | **Encadenamiento:** obtiene un usuario y usa su `id` para pedir sus posts, verificando que todos le pertenezcan |
 
 Los tests son independientes entre sí: cada test de UI abre su propio navegador y no depende de otros.
 
@@ -125,7 +126,7 @@ Se regenera por completo en cada ejecución, así que refleja siempre la última
 
 ## Control de versiones
 
-El desarrollo se hizo con ramas por funcionalidad (`feature/page-objects`, `feature/datos-parametrizados`, `feature/capturas-y-logging`, `feature/api-tests`), fusionadas con `main` mediante pull requests.
+El desarrollo se hizo con ramas por funcionalidad (`feature/page-objects`, `feature/datos-parametrizados`, `feature/capturas-y-logging`, `feature/api-tests`, `feature/readme`, `feature/api-encadenado`), fusionadas con `main` mediante pull requests.
 
 ## Autora
 
