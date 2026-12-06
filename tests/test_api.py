@@ -51,3 +51,20 @@ def test_api_04_get_recurso_inexistente():
     respuesta = requests.get(f"{BASE_URL}/posts/99999", timeout=10)
 
     assert respuesta.status_code == 404, f"ERROR: Código esperado 404, obtenido: {respuesta.status_code}"
+
+def test_api_05_encadenar_peticiones():
+    # Petición 1: obtener un usuario
+    logger.info("GET %s/users/1", BASE_URL)
+    respuesta_usuario = requests.get(f"{BASE_URL}/users/1", timeout=10)
+    assert respuesta_usuario.status_code == 200, f"ERROR: Código esperado 200, obtenido: {respuesta_usuario.status_code}"
+    usuario = respuesta_usuario.json()
+
+    # Petición 2: uso el id del usuario obtenido para pedir sus posts
+    logger.info("GET %s/posts?userId=%s", BASE_URL, usuario["id"])
+    respuesta_posts = requests.get(f"{BASE_URL}/posts", params={"userId": usuario["id"]}, timeout=10)
+    assert respuesta_posts.status_code == 200, f"ERROR: Código esperado 200, obtenido: {respuesta_posts.status_code}"
+
+    posts = respuesta_posts.json()
+    assert len(posts) > 0, "ERROR: El usuario no tiene posts"
+    for post in posts:
+        assert post["userId"] == usuario["id"], f"ERROR: El post {post['id']} no pertenece al usuario {usuario['id']}"
