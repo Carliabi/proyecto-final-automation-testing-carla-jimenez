@@ -1,97 +1,101 @@
-2026-12-05 00:31:47 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:31:51 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:31:55 [INFO] conftest: Chrome iniciado
-2026-12-05 00:31:55 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:31:57 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:31:58 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:32:04 [INFO] conftest: Chrome cerrado
-2026-12-05 00:32:05 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:32:06 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:32:09 [INFO] conftest: Chrome iniciado
-2026-12-05 00:32:09 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:32:10 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:32:12 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:32:18 [INFO] conftest: Chrome cerrado
-2026-12-05 00:32:18 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:32:19 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:32:22 [INFO] conftest: Chrome iniciado
-2026-12-05 00:32:22 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:32:23 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:32:24 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:32:32 [INFO] conftest: Chrome cerrado
-2026-12-05 00:32:32 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:32:34 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:32:37 [INFO] conftest: Chrome iniciado
-2026-12-05 00:32:37 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:32:39 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:32:40 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:32:44 [INFO] conftest: Chrome cerrado
-2026-12-05 00:32:44 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:32:46 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:32:48 [INFO] conftest: Chrome iniciado
-2026-12-05 00:32:48 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:32:49 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:32:51 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:32:51 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
-2026-12-05 00:32:55 [INFO] conftest: Chrome cerrado
-2026-12-05 00:32:55 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:32:56 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:32:59 [INFO] conftest: Chrome iniciado
-2026-12-05 00:32:59 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:00 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:33:01 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:33:01 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
-2026-12-05 00:33:05 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:05 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:33:06 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:33:09 [INFO] conftest: Chrome iniciado
-2026-12-05 00:33:09 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:09 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:33:11 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:33:11 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
-2026-12-05 00:33:11 [INFO] pages.inventory_page: Abriendo el carrito
-2026-12-05 00:33:15 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:15 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:33:16 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:33:19 [INFO] conftest: Chrome iniciado
-2026-12-05 00:33:19 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:20 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:33:21 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
-2026-12-05 00:33:21 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
-2026-12-05 00:33:21 [INFO] pages.inventory_page: Abriendo el carrito
-2026-12-05 00:33:25 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:25 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:33:27 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:33:29 [INFO] conftest: Chrome iniciado
-2026-12-05 00:33:29 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:30 [INFO] pages.login_page: Intentando login con usuario: 'usuario_inventado'
-2026-12-05 00:33:31 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
-2026-12-05 00:33:36 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:36 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:33:37 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:33:40 [INFO] conftest: Chrome iniciado
-2026-12-05 00:33:40 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:41 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:33:42 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
-2026-12-05 00:33:47 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:47 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:33:48 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:33:51 [INFO] conftest: Chrome iniciado
-2026-12-05 00:33:51 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:33:52 [INFO] pages.login_page: Intentando login con usuario: ''
-2026-12-05 00:33:53 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username is required
-2026-12-05 00:33:59 [INFO] conftest: Chrome cerrado
-2026-12-05 00:33:59 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:34:03 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:34:07 [INFO] conftest: Chrome iniciado
-2026-12-05 00:34:08 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:34:09 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
-2026-12-05 00:34:10 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Password is required
-2026-12-05 00:34:15 [INFO] conftest: Chrome cerrado
-2026-12-05 00:34:15 [INFO] WDM: ====== WebDriver manager ======
-2026-12-05 00:34:17 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
-2026-12-05 00:34:22 [INFO] conftest: Chrome iniciado
-2026-12-05 00:34:22 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
-2026-12-05 00:34:23 [INFO] pages.login_page: Intentando login con usuario: 'locked_out_user'
-2026-12-05 00:34:24 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Sorry, this user has been locked out.
-2026-12-05 00:34:29 [INFO] conftest: Chrome cerrado
+2026-12-05 21:47:24 [INFO] test_api: GET https://jsonplaceholder.typicode.com/posts/1
+2026-12-05 21:47:31 [INFO] test_api: POST https://jsonplaceholder.typicode.com/posts con datos: {'title': 'Post de prueba', 'body': 'Contenido de prueba', 'userId': 1}
+2026-12-05 21:47:33 [INFO] test_api: DELETE https://jsonplaceholder.typicode.com/posts/1
+2026-12-05 21:47:35 [INFO] test_api: GET https://jsonplaceholder.typicode.com/posts/99999
+2026-12-05 21:47:36 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:47:43 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:47:52 [INFO] conftest: Chrome iniciado
+2026-12-05 21:47:52 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:47:54 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:47:56 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:48:02 [INFO] conftest: Chrome cerrado
+2026-12-05 21:48:02 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:48:04 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:48:09 [INFO] conftest: Chrome iniciado
+2026-12-05 21:48:09 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:48:11 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:48:13 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:48:19 [INFO] conftest: Chrome cerrado
+2026-12-05 21:48:19 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:48:22 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:48:25 [INFO] conftest: Chrome iniciado
+2026-12-05 21:48:25 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:48:26 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:48:28 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:48:32 [INFO] conftest: Chrome cerrado
+2026-12-05 21:48:32 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:48:34 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:48:36 [INFO] conftest: Chrome iniciado
+2026-12-05 21:48:36 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:48:37 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:48:39 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:48:44 [INFO] conftest: Chrome cerrado
+2026-12-05 21:48:44 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:48:46 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:48:50 [INFO] conftest: Chrome iniciado
+2026-12-05 21:48:50 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:48:53 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:48:54 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:48:55 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
+2026-12-05 21:48:58 [INFO] conftest: Chrome cerrado
+2026-12-05 21:48:58 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:49:02 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:49:06 [INFO] conftest: Chrome iniciado
+2026-12-05 21:49:06 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:49:09 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:49:10 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:49:10 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
+2026-12-05 21:49:14 [INFO] conftest: Chrome cerrado
+2026-12-05 21:49:14 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:49:17 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:49:20 [INFO] conftest: Chrome iniciado
+2026-12-05 21:49:20 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:49:21 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:49:23 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:49:23 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
+2026-12-05 21:49:23 [INFO] pages.inventory_page: Abriendo el carrito
+2026-12-05 21:49:27 [INFO] conftest: Chrome cerrado
+2026-12-05 21:49:27 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:49:29 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:49:31 [INFO] conftest: Chrome iniciado
+2026-12-05 21:49:31 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:49:32 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:49:33 [INFO] pages.inventory_page: Página de inventario cargada con productos visibles
+2026-12-05 21:49:34 [INFO] pages.inventory_page: Agregando al carrito el primer producto: Sauce Labs Backpack
+2026-12-05 21:49:34 [INFO] pages.inventory_page: Abriendo el carrito
+2026-12-05 21:49:38 [INFO] conftest: Chrome cerrado
+2026-12-05 21:49:38 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:49:44 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:49:49 [INFO] conftest: Chrome iniciado
+2026-12-05 21:49:49 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:49:50 [INFO] pages.login_page: Intentando login con usuario: 'usuario_inventado'
+2026-12-05 21:49:52 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-12-05 21:49:57 [INFO] conftest: Chrome cerrado
+2026-12-05 21:49:57 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:49:59 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:50:02 [INFO] conftest: Chrome iniciado
+2026-12-05 21:50:02 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:50:03 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:50:04 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username and password do not match any user in this service
+2026-12-05 21:50:10 [INFO] conftest: Chrome cerrado
+2026-12-05 21:50:10 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:50:14 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:50:18 [INFO] conftest: Chrome iniciado
+2026-12-05 21:50:19 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:50:20 [INFO] pages.login_page: Intentando login con usuario: ''
+2026-12-05 21:50:21 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Username is required
+2026-12-05 21:50:26 [INFO] conftest: Chrome cerrado
+2026-12-05 21:50:26 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:50:30 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:50:33 [INFO] conftest: Chrome iniciado
+2026-12-05 21:50:33 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:50:34 [INFO] pages.login_page: Intentando login con usuario: 'standard_user'
+2026-12-05 21:50:36 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Password is required
+2026-12-05 21:50:40 [INFO] conftest: Chrome cerrado
+2026-12-05 21:50:40 [INFO] WDM: ====== WebDriver manager ======
+2026-12-05 21:50:43 [INFO] WDM: Driver [C:\Users\Carli\.wdm\drivers\chromedriver\win64\158.0.8127.107\chromedriver-win64/chromedriver.exe] found in cache by browser version
+2026-12-05 21:50:45 [INFO] conftest: Chrome iniciado
+2026-12-05 21:50:45 [INFO] pages.login_page: Abriendo la página de login: https://www.saucedemo.com
+2026-12-05 21:50:47 [INFO] pages.login_page: Intentando login con usuario: 'locked_out_user'
+2026-12-05 21:50:51 [INFO] pages.login_page: Mensaje de error mostrado: Epic sadface: Sorry, this user has been locked out.
+2026-12-05 21:50:54 [INFO] conftest: Chrome cerrado
